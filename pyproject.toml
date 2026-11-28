@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-memory-router"
+version = "0.1.0"
+description = "Local Markdown memory routing with bounded evidence and auditable citations"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+memory-router = "memory_router.cli:main"
+
+[tool.setuptools]
+packages = ["memory_router"]

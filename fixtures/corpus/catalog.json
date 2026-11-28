@@ -1,0 +1,74 @@
+{
+  "projects": {
+    "alder": [
+      "Alder",
+      "ALD"
+    ],
+    "alder-north": [
+      "Alder North",
+      "ANX"
+    ],
+    "tern": [
+      "Tern",
+      "TRN"
+    ],
+    "juniper": [
+      "Juniper",
+      "JNP"
+    ],
+    "beacon": [
+      "Beacon",
+      "BCN"
+    ],
+    "quartz": [
+      "Quartz",
+      "QTZ"
+    ]
+  },
+  "slots": {
+    "launch_handoff_owner": [
+      "launch handoff owner",
+      "handoff owner",
+      "handoff lead",
+      "handoff ownership"
+    ],
+    "decision_deadline": [
+      "decision deadline",
+      "deadline",
+      "when is the decision due",
+      "decision due",
+      "cutoff"
+    ],
+    "handoff_change_reason": [
+      "handoff change reason",
+      "why did that change",
+      "why did it change",
+      "why did the handoff change",
+      "rationale"
+    ],
+    "handoff_approver": [
+      "handoff approver",
+      "approved the handoff",
+      "signed off on the handoff",
+      "approval authority"
+    ],
+    "release_contact": [
+      "release contact",
+      "release point of contact",
+      "escalation contact"
+    ],
+    "release_status": [
+      "release status",
+      "launch status",
+      "release readiness"
+    ],
+    "release_channel": [
+      "release channel",
+      "announcement channel"
+    ],
+    "rollout_scope": [
+      "rollout scope",
+      "launch scope"
+    ]
+  }
+}
